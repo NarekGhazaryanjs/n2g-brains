@@ -1,0 +1,16 @@
+{
+  "name": "n2g-brains",
+  "version": "1.0.0",
+  "description": "N2G Brains website with admin panel",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^5.1.0"
+  }
+}

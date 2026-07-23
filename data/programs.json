@@ -1,0 +1,307 @@
+[
+  {
+    "id": "frontend",
+    "image": "https://images.unsplash.com/photo-1517180102446-f3ece451e9d8?auto=format&fit=crop&w=1200&q=80",
+    "reverse": false,
+    "am": {
+      "title": "Frontend Development",
+      "text": "Կայքի տեսանելի մասի ամբողջական ուսուցում՝ հիմքերից մինչև state management և version control։",
+      "list": [
+        "HTML, CSS, SASS, SCSS",
+        "JavaScript (JS)",
+        "Axios, Lodash",
+        "React",
+        "Git, GitHub",
+        "Big O Notation",
+        "Recoil, Redux"
+      ]
+    },
+    "en": {
+      "title": "Frontend Development",
+      "text": "Complete training for the visible part of the web — from foundations to state management and version control.",
+      "list": [
+        "HTML, CSS, SASS, SCSS",
+        "JavaScript (JS)",
+        "Axios, Lodash",
+        "React",
+        "Git, GitHub",
+        "Big O Notation",
+        "Recoil, Redux"
+      ]
+    },
+    "ru": {
+      "title": "Frontend-разработка",
+      "text": "Полное обучение видимой части сайта — от основ до управления состоянием и контроля версий.",
+      "list": [
+        "HTML, CSS, SASS, SCSS",
+        "JavaScript (JS)",
+        "Axios, Lodash",
+        "React",
+        "Git, GitHub",
+        "Big O Notation",
+        "Recoil, Redux"
+      ]
+    }
+  },
+  {
+    "id": "backend",
+    "image": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=1200&q=80",
+    "reverse": true,
+    "am": {
+      "title": "Backend Development",
+      "text": "Սերվերային ծրագրավորման գործնական ուղի՝ API, տվյալների բազա և authentication մեխանիզմներով։",
+      "list": [
+        "Node, NPM, Express",
+        "API",
+        "EJS",
+        "MongoDB, Mongoose",
+        "Local Authentication",
+        "JWT"
+      ]
+    },
+    "en": {
+      "title": "Backend Development",
+      "text": "A practical server-side path with API, databases, and authentication mechanisms.",
+      "list": [
+        "Node, NPM, Express",
+        "API",
+        "EJS",
+        "MongoDB, Mongoose",
+        "Local Authentication",
+        "JWT"
+      ]
+    },
+    "ru": {
+      "title": "Backend-разработка",
+      "text": "Практический серверный путь с API, базами данных и механизмами аутентификации.",
+      "list": [
+        "Node, NPM, Express",
+        "API",
+        "EJS",
+        "MongoDB, Mongoose",
+        "Локальная аутентификация",
+        "JWT"
+      ]
+    }
+  },
+  {
+    "id": "ux",
+    "image": "https://images.unsplash.com/photo-1545239351-1141bd82e8a6?auto=format&fit=crop&w=1200&q=80",
+    "reverse": false,
+    "am": {
+      "title": "UX/UI Design",
+      "text": "Ինտերֆեյսի և օգտատիրոջ փորձի ամբողջական ուղի՝ հետազոտությունից մինչև պրոտոտիպ և վերջնական դիզայն։",
+      "list": [
+        "UX մտածելակերպ և խնդիրների վերլուծություն",
+        "User Flow, Information Architecture",
+        "Wireframe և Prototype",
+        "Figma գործնական աշխատանք",
+        "UI kit և Design System",
+        "Typography, Color, Visual hierarchy",
+        "Portfolio case study պատրաստում"
+      ]
+    },
+    "en": {
+      "title": "UX/UI Design",
+      "text": "A full path for interface and user experience — from research to prototype and final design.",
+      "list": [
+        "UX thinking and problem analysis",
+        "User Flow, Information Architecture",
+        "Wireframe and Prototype",
+        "Hands-on Figma work",
+        "UI kit and Design System",
+        "Typography, Color, Visual hierarchy",
+        "Portfolio case study preparation"
+      ]
+    },
+    "ru": {
+      "title": "UX/UI дизайн",
+      "text": "Полный путь интерфейса и пользовательского опыта — от исследования до прототипа и финального дизайна.",
+      "list": [
+        "UX-мышление и анализ задач",
+        "User Flow и информационная архитектура",
+        "Wireframe и прототип",
+        "Практическая работа в Figma",
+        "UI kit и дизайн-система",
+        "Типографика, цвет, визуальная иерархия",
+        "Подготовка кейса для портфолио"
+      ]
+    }
+  },
+  {
+    "id": "game",
+    "image": "https://images.unsplash.com/photo-1511512578047-dfb367046420?auto=format&fit=crop&w=1200&q=80",
+    "reverse": true,
+    "am": {
+      "title": "Game Development",
+      "text": "Խաղի կառուցման պրակտիկ ուսուցում՝ գաղափարից մինչև աշխատող demo և թիմային նախագիծ։",
+      "list": [
+        "Game Design հիմունքներ",
+        "Gameplay mechanics և balancing",
+        "Scene/Level կառուցում",
+        "Character control և interaction",
+        "UI in games",
+        "Performance optimization հիմունքներ",
+        "Team-based mini game project"
+      ]
+    },
+    "en": {
+      "title": "Game Development",
+      "text": "Practical game-building training — from idea to working demo and team project.",
+      "list": [
+        "Game Design fundamentals",
+        "Gameplay mechanics and balancing",
+        "Scene/Level building",
+        "Character control and interaction",
+        "UI in games",
+        "Performance optimization basics",
+        "Team-based mini game project"
+      ]
+    },
+    "ru": {
+      "title": "Разработка игр",
+      "text": "Практическое обучение созданию игр — от идеи до рабочего демо и командного проекта.",
+      "list": [
+        "Основы геймдизайна",
+        "Игровая механика и балансировка",
+        "Создание сцен и уровней",
+        "Управление персонажем и взаимодействие",
+        "Интерфейс в играх",
+        "Основы оптимизации производительности",
+        "Командный мини-игровой проект"
+      ]
+    }
+  },
+  {
+    "id": "smm",
+    "image": "https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=1200&q=80",
+    "reverse": false,
+    "am": {
+      "title": "SMM",
+      "text": "Սոցիալական մեդիայի պրակտիկ կառավարում՝ բրենդի դիրքավորումից մինչև measurable արդյունքներ։",
+      "list": [
+        "SMM ռազմավարություն և positioning",
+        "Թիրախային լսարանի վերլուծություն",
+        "Content plan և rubrics",
+        "Reels/Post/Story կոնտենտի ձևաչափեր",
+        "Գովազդային արշավների հիմունքներ",
+        "Analytics, KPI և հաշվետվություն",
+        "Բրենդի tone of voice և հաղորդակցություն"
+      ]
+    },
+    "en": {
+      "title": "SMM",
+      "text": "Practical social media management — from brand positioning to measurable results.",
+      "list": [
+        "SMM strategy and positioning",
+        "Target audience analysis",
+        "Content plan and rubrics",
+        "Reels/Post/Story content formats",
+        "Ad campaign fundamentals",
+        "Analytics, KPI and reporting",
+        "Brand tone of voice and communication"
+      ]
+    },
+    "ru": {
+      "title": "SMM-маркетинг",
+      "text": "Практическое управление соцсетями — от позиционирования бренда до измеримых результатов.",
+      "list": [
+        "SMM-стратегия и позиционирование",
+        "Анализ целевой аудитории",
+        "Контент-план и рубрики",
+        "Форматы контента Reels / Post / Story",
+        "Основы рекламных кампаний",
+        "Аналитика, KPI и отчетность",
+        "Tone of voice бренда и коммуникация"
+      ]
+    }
+  },
+  {
+    "id": "qa",
+    "image": "https://images.unsplash.com/photo-1518773553398-650c184e0bb3?auto=format&fit=crop&w=1200&q=80",
+    "reverse": true,
+    "am": {
+      "title": "QA",
+      "text": "Որակի վերահսկման փուլային ուսուցում՝ test planning-ից մինչև bug tracking և release readiness։",
+      "list": [
+        "QA հիմունքներ և SDLC/STLC",
+        "Manual testing մեթոդներ",
+        "Test case, checklist, test plan",
+        "Bug report-ի ճիշտ գրառում",
+        "API testing հիմունքներ",
+        "Regression և smoke testing",
+        "Թիմային QA workflow"
+      ]
+    },
+    "en": {
+      "title": "QA",
+      "text": "Step-by-step quality assurance training — from test planning to bug tracking and release readiness.",
+      "list": [
+        "QA fundamentals and SDLC/STLC",
+        "Manual testing methods",
+        "Test case, checklist, test plan",
+        "Proper bug report writing",
+        "API testing basics",
+        "Regression and smoke testing",
+        "Team QA workflow"
+      ]
+    },
+    "ru": {
+      "title": "QA-тестирование",
+      "text": "Поэтапное обучение контролю качества — от планирования тестов до отслеживания багов и готовности к релизу.",
+      "list": [
+        "Основы QA и SDLC/STLC",
+        "Методы ручного тестирования",
+        "Test case, checklist, test plan",
+        "Правильное написание bug report",
+        "Основы API-тестирования",
+        "Regression и smoke testing",
+        "Командный QA workflow"
+      ]
+    }
+  },
+  {
+    "id": "english",
+    "image": "https://images.unsplash.com/photo-1546410531-bb4caa6b424d?auto=format&fit=crop&w=1200&q=80",
+    "reverse": false,
+    "am": {
+      "title": "Անգլերեն",
+      "text": "Լեզվի գործնական ուսուցում՝ հաղորդակցություն, մասնագիտական բառապաշար և վստահ խոսք։",
+      "list": [
+        "Grammar հիմունքներ և sentence structure",
+        "Speaking practice և pronunciation",
+        "Listening և reading comprehension",
+        "Vocabulary՝ առօրյա և մասնագիտական",
+        "Writing skills (նամակ, կարճ տեքստ, CV)",
+        "Interview communication practice",
+        "Level-based progression (սկսնակից առաջադեմ)"
+      ]
+    },
+    "en": {
+      "title": "English",
+      "text": "Practical language training — communication, professional vocabulary, and confident speaking.",
+      "list": [
+        "Grammar fundamentals and sentence structure",
+        "Speaking practice and pronunciation",
+        "Listening and reading comprehension",
+        "Vocabulary: everyday and professional",
+        "Writing skills (email, short text, CV)",
+        "Interview communication practice",
+        "Level-based progression (beginner to advanced)"
+      ]
+    },
+    "ru": {
+      "title": "Английский язык",
+      "text": "Практическое изучение языка — коммуникация, профессиональный словарь и уверенная речь.",
+      "list": [
+        "Основы грамматики и структура предложений",
+        "Практика речи и произношение",
+        "Аудирование и понимание текста",
+        "Словарный запас: повседневный и профессиональный",
+        "Письменные навыки (письмо, короткий текст, CV)",
+        "Практика общения на собеседовании",
+        "Прогрессия по уровням (от начального до продвинутого)"
+      ]
+    }
+  }
+]

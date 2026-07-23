@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="hy">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>N2G Admin</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Noto+Sans+Armenian:wght@400;500;600;700;800&family=Noto+Serif+Armenian:wght@600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/admin/admin.css" />
+  </head>
+  <body>
+    <div id="login-view" class="login-view">
+      <form id="login-form" class="login-card">
+        <div class="login-brand">N2G</div>
+        <h1>Admin</h1>
+        <p>Մուտք գործեք՝ կայքի բովանդակությունը խմբագրելու համար</p>
+        <label for="login-password">Գաղտնաբառ</label>
+        <input id="login-password" type="password" placeholder="••••••••" required autocomplete="current-password" />
+        <button type="submit">Մուտք</button>
+        <p id="login-error" class="error"></p>
+      </form>
+    </div>
+
+    <div id="admin-view" class="admin-view hidden">
+      <aside class="sidebar">
+        <div class="brand">
+          <span class="brand-mark">N2G</span>
+          <span class="brand-sub">Admin</span>
+        </div>
+        <nav id="section-nav" class="section-nav"></nav>
+        <div class="sidebar-actions">
+          <button id="save-btn" type="button" class="primary">Պահպանել փոփոխությունները</button>
+          <button id="logout-btn" type="button" class="ghost">Ելք</button>
+          <p id="save-status" class="status"></p>
+        </div>
+      </aside>
+      <main class="workspace">
+        <header class="workspace-head">
+          <div>
+            <h2 id="section-title">Բովանդակություն</h2>
+            <p id="section-hint">Խմբագրիր բլոկով՝ վերնագիր, հետո տեքստ։</p>
+          </div>
+        </header>
+        <div id="editor-root" class="editor-root"></div>
+      </main>
+    </div>
+
+    <script src="/admin/admin.js"></script>
+  </body>
+</html>
