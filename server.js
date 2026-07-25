@@ -91,7 +91,20 @@ app.put("/api/admin/content", requireAuth, (req, res) => {
   res.json({ ok: true });
 });
 
-app.listen(PORT, () => {
-  console.log(`N2G Brains running at http://localhost:${PORT}`);
-  console.log(`Admin panel: http://localhost:${PORT}/admin`);
-});
+module.exports = app;
+
+const start = () => {
+  const HOST = process.env.HOST || "0.0.0.0";
+  app.listen(PORT, HOST, () => {
+    console.log(`N2G Brains running at http://${HOST}:${PORT}`);
+    console.log(`Admin panel: http://${HOST}:${PORT}/admin`);
+  });
+};
+
+// Local / VPS: run directly. cPanel Passenger: just exports `app`.
+if (typeof PhusionPassenger !== "undefined") {
+  PhusionPassenger.configure({ autoInstall: false });
+  app.listen("passenger");
+} else if (require.main === module) {
+  start();
+}
